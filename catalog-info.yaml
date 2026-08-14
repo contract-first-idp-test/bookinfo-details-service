@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: details
+  title: details
+  description: Details Service
+  annotations:
+    backstage.io/kubernetes-id: details
+    contract-first-idp.github.io/scm-provider: github
+    contract-first-idp.github.io/scm-host: github.com
+    contract-first-idp.github.io/domain-org: contract-first-idp-test
+    contract-first-idp.github.io/domain-repo: customer-experience-domain
+    contract-first-idp.github.io/repository-name: bookinfo-details-service
+    contract-first-idp.github.io/implementation-profile: quarkus-camel-openapi
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/domain-maintainers
+  system: system:default/bookinfo
+  providesApis:
+    - api:default/details
